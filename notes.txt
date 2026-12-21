@@ -1,5 +1,1 @@
-local edit
-로컬 notes.txt 수정
-로컬 notes.txt 수정
-=======
-local = web
+base
